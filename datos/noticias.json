@@ -4,13 +4,15 @@
     "titulo": "La biblioteca abre un club de lectura",
     "categoria": "Cultura",
     "fecha": "2026-12-06",
-    "resumen": "El grupo se reunirá una vez al mes para comentar un libro elegido entre todos.",
+    "resumen": "La biblioteca pondrá en marcha un grupo abierto a todos los cursos. Habrá una lectura al mes y espacio para recomendar libros, cómics y relatos.",
     "imagen": "img/lectura.svg",
     "alt": "Ilustración de un libro abierto sobre una mesa",
     "contenido": [
-      "La biblioteca del centro ha propuesto un club de lectura abierto a todos los cursos. La idea es dedicar un rato al mes a hablar de libros sin tener que preparar un examen ni un trabajo.",
-      "En la primera reunión, cada participante podrá recomendar una lectura corta. Después se votará el libro del mes y se acordará una fecha para comentarlo. También se aceptarán cómics y recopilaciones de relatos.",
-      "Para apuntarse bastará con dejar el nombre en el mostrador de la biblioteca. No hace falta haber participado antes en un club ni leer a un ritmo concreto."
+      "La biblioteca del centro prepara un club de lectura para quienes quieran compartir libros y descubrir recomendaciones de otros alumnos. La actividad estará abierta a todos los cursos y tendrá una reunión al mes, de unos 45 minutos, en la zona de mesas de la biblioteca.",
+      "En el primer encuentro, cada participante podrá llevar una propuesta y explicar en un par de minutos por qué la recomienda. Entre todas se escogerán tres opciones y se votará la lectura del mes. Para empezar se buscarán obras cortas que se puedan conseguir en préstamo; también tendrán sitio los cómics y los libros de relatos.",
+      "Las reuniones combinarán una conversación sobre la historia con preguntas sencillas: qué personaje ha llamado más la atención, qué parte ha resultado más difícil o si el final encaja con el resto del libro. Quien todavía no haya terminado podrá escuchar y participar en la primera parte, antes de comentar el desenlace.",
+      "El grupo preparará además un pequeño tablón de recomendaciones. Cada lector podrá añadir una tarjeta con el título, el autor y unas líneas de opinión, sin contar el final. Así, las propuestas llegarán también a quienes no puedan acudir a las reuniones.",
+      "Para apuntarse bastará con dejar el nombre y el curso en el mostrador de la biblioteca. Allí se anunciarán el horario de la primera sesión y los ejemplares disponibles. No habrá que comprar ningún libro ni preparar una ficha de lectura."
     ]
   },
   {
@@ -18,13 +20,15 @@
     "titulo": "Un taller para crear tu primera página web",
     "categoria": "Tecnología",
     "fecha": "2026-12-05",
-    "resumen": "Los alumnos practicarán con HTML y CSS en una actividad pensada para principiantes.",
+    "resumen": "Dos sesiones prácticas servirán para aprender lo básico de HTML y CSS. Cada participante terminará una página que podrá seguir mejorando en casa.",
     "imagen": "img/tecnologia.svg",
     "alt": "Ilustración de un ordenador portátil con etiquetas de código en la pantalla",
     "contenido": [
-      "El aula de informática acogerá un taller básico de creación de páginas web. Durante la sesión se explicará para qué sirven HTML y CSS y cómo se pueden combinar en un proyecto pequeño.",
-      "Cada participante preparará una página con un título, una imagen, varios párrafos y un enlace. Después podrá cambiar los colores y el tamaño de las letras para comprobar el resultado en el navegador.",
-      "Los ordenadores del aula tendrán lo necesario para hacer la actividad. Al terminar, los alumnos podrán llevarse sus archivos y continuar el ejercicio en casa."
+      "El aula de informática acogerá un taller para alumnos que quieran probar a crear una página web desde cero. La propuesta se repartirá en dos sesiones de 90 minutos y no requerirá conocimientos de programación. Los ordenadores tendrán preparado un editor de texto y un navegador.",
+      "La primera sesión se dedicará a HTML. Después de una explicación breve, cada participante organizará una página sobre una afición o una actividad del centro. Tendrá que incluir un título, varios párrafos, una imagen con su descripción y un enlace que permita visitar otra página.",
+      "En la segunda sesión se trabajará con CSS para cambiar colores, márgenes y tamaños de letra. También se probará qué ocurre al reducir la ventana del navegador. La idea es que el contenido se pueda leer en una pantalla pequeña sin tener que desplazarlo hacia los lados.",
+      "Durante las prácticas se trabajará por parejas para revisar los ejercicios, aunque cada alumno conservará sus propios archivos. Una parte del taller se reservará para errores frecuentes, como una imagen que no aparece porque su ruta está mal escrita o un enlace que apunta a un archivo que no existe.",
+      "Al terminar habrá una puesta en común para enseñar las páginas y comentar una mejora de cada una. Los archivos podrán guardarse en una memoria USB o en la carpeta personal del alumno. La inscripción se realizará en el aula de informática hasta completar los puestos disponibles."
     ]
   },
   {
@@ -32,13 +36,15 @@
     "titulo": "El torneo de baloncesto ya tiene equipos",
     "categoria": "Deporte",
     "fecha": "2026-12-04",
-    "resumen": "Los partidos se jugarán durante los recreos y habrá una fase final entre los cuatro mejores.",
+    "resumen": "Ocho equipos participarán en una competición de tres contra tres durante los recreos. Los dos primeros de cada grupo pasarán a semifinales.",
     "imagen": "img/deporte.svg",
     "alt": "Ilustración de un balón de baloncesto junto a una canasta",
     "contenido": [
-      "El torneo de baloncesto del centro contará con ocho equipos. La organización ha cerrado las inscripciones y está preparando el calendario para que los partidos no coincidan con las clases.",
-      "Los encuentros serán cortos y se disputarán durante los recreos. Primero habrá una fase de grupos y después jugarán las semifinales los cuatro equipos con más puntos.",
-      "El calendario se colocará en el tablón del gimnasio. Si llueve y no se puede utilizar la pista, el partido se moverá a otro día."
+      "El torneo de baloncesto del centro ya cuenta con ocho equipos inscritos. Los partidos se jugarán durante los recreos, en formato de tres contra tres, para aprovechar la pista y permitir que se celebre un encuentro sin ocupar toda la mañana.",
+      "Los equipos se repartirán en dos grupos de cuatro. En la primera fase, cada conjunto jugará contra los otros tres de su grupo. Los dos primeros de cada clasificación pasarán a semifinales y los ganadores disputarán la final. El calendario completo se colocará en el tablón del gimnasio.",
+      "Cada partido tendrá una duración de doce minutos. La organización entregará antes del inicio una hoja con las normas, el sistema de puntuación y el criterio de desempate. Cada equipo podrá contar con dos suplentes, de modo que sea posible hacer cambios y repartir el tiempo de juego.",
+      "El profesorado de Educación Física coordinará los encuentros con ayuda de alumnos voluntarios para llevar el marcador. Se pedirá a los participantes que estén en la pista al comienzo del recreo y que avisen con tiempo si tienen una actividad de clase que les impida asistir.",
+      "Además del resultado, se dará importancia al respeto a los rivales y al cuidado del material. Si llueve y no se puede utilizar la pista, el partido se aplazará y la nueva fecha se anunciará en el mismo tablón. El resto de los alumnos podrá acercarse a animar a sus compañeros."
     ]
   },
   {
@@ -46,13 +52,15 @@
     "titulo": "El pasillo se llena de fotografías del barrio",
     "categoria": "Cultura",
     "fecha": "2026-12-03",
-    "resumen": "Una pequeña exposición reúne imágenes de lugares cotidianos vistos por los alumnos.",
-    "imagen": "img/lectura.svg",
-    "alt": "Ilustración de un libro abierto, símbolo de la sección de cultura",
+    "resumen": "La exposición «A diez minutos de clase» recogerá fotografías hechas por los alumnos. El tema será encontrar algo interesante en los lugares de siempre.",
+    "imagen": "img/fotografia.svg",
+    "alt": "Ilustración de una cámara fotográfica junto a dos fotografías",
     "contenido": [
-      "El pasillo principal será el espacio elegido para una exposición de fotografías del barrio. La actividad propone fijarse en detalles que suelen pasar desapercibidos al ir a clase.",
-      "Cada alumno podrá presentar una imagen acompañada de un título y una explicación breve. Se podrán fotografiar calles, edificios, parques o pequeños objetos, evitando mostrar personas reconocibles sin su permiso.",
-      "La exposición permanecerá abierta durante una semana. Al finalizar, las fotografías se devolverán a sus autores."
+      "El pasillo principal se convertirá durante una semana en una pequeña sala de fotografía. La exposición llevará por título «A diez minutos de clase» y reunirá imágenes del entorno del centro tomadas por los propios alumnos. La propuesta consiste en mirar con más atención los sitios por los que se pasa casi todos los días.",
+      "Se podrán presentar fotografías de calles, comercios, parques, edificios o detalles más pequeños, como la textura de una pared o la sombra de un árbol. No hará falta una cámara especial: las imágenes hechas con el móvil tendrán el mismo espacio que las realizadas con otros equipos.",
+      "Cada participante podrá enviar hasta dos fotografías, de las que se elegirá una para la exposición. Las imágenes irán acompañadas de un título, el lugar donde se tomaron y un texto breve que explique qué llamó la atención de su autor. Se evitarán las fotografías de personas reconocibles sin su permiso.",
+      "La selección buscará variedad de temas y formas de mirar el barrio. Se valorará que la imagen cuente algo y que el texto ayude a entenderla, sin dar prioridad al tipo de cámara utilizado. Un grupo de alumnos colaborará en la colocación de las copias y de las tarjetas con los nombres de sus autores.",
+      "La visita podrá hacerse durante los cambios de clase y los recreos. Al terminar la semana, las fotografías se devolverán a sus autores y se recogerán propuestas para una próxima exposición. El plazo y la forma de entregar las imágenes se anunciarán en el tablón de la biblioteca."
     ]
   },
   {
@@ -60,13 +68,15 @@
     "titulo": "El aula de informática prepara un punto de reciclaje",
     "categoria": "Tecnología",
     "fecha": "2026-12-02",
-    "resumen": "La recogida de pequeños accesorios ayudará a separar los residuos electrónicos del resto.",
-    "imagen": "img/tecnologia.svg",
-    "alt": "Ilustración de un ordenador portátil, símbolo de la sección de tecnología",
+    "resumen": "El centro recogerá cables, ratones y pequeños accesorios que ya no se utilizan. La actividad incluirá un taller para distinguir qué se puede reutilizar.",
+    "imagen": "img/reciclaje.svg",
+    "alt": "Ilustración de tres flechas de reciclaje junto a un ratón y un cable",
     "contenido": [
-      "El centro está preparando un punto de recogida de pequeños accesorios electrónicos que ya no funcionan. Se instalará junto al aula de informática y tendrá indicaciones sobre qué materiales se pueden depositar.",
-      "Antes de llevar un objeto, los alumnos deberán consultar la lista del tablón. Los equipos grandes y las baterías dañadas no se dejarán en este punto y se consultará al personal responsable cómo gestionarlos.",
-      "La actividad incluirá una explicación sobre la diferencia entre reparar, reutilizar y reciclar. El material recogido se entregará después a un servicio de gestión de residuos."
+      "El departamento de Tecnología prepara un punto de recogida de pequeños accesorios electrónicos junto al aula de informática. La campaña durará dos semanas y empezará con una explicación en clase sobre los objetos que se pueden llevar y el destino que tendrá cada uno.",
+      "La recogida estará centrada en cables, ratones y otros periféricos pequeños sin pilas ni baterías. Antes de dejar un objeto habrá que consultar la lista del tablón. No se recogerán ordenadores, teléfonos ni aparatos que puedan guardar archivos personales; tampoco se aceptarán baterías ni equipos de gran tamaño.",
+      "Los materiales se entregarán al profesor responsable en el horario indicado, en lugar de dejarlos sueltos en el pasillo. Cada objeto se anotará en una hoja de registro para conocer qué tipos de accesorios se acumulan más. Con esos datos, el grupo preparará un resumen al terminar la campaña.",
+      "La propuesta incluirá un taller sobre reparación y reutilización. A partir de varios ejemplos preparados por el profesorado, se comentará por qué un accesorio que ya no sirve para una persona puede seguir teniendo uso en otro equipo. La revisión del material se hará siempre con el responsable de la actividad.",
+      "Los objetos que no puedan aprovecharse se entregarán a un servicio de gestión de residuos. El balance final se colocará en el tablón del aula, con el número de accesorios recogidos y cuántos han podido reutilizarse. La intención es que la campaña sirva también para pensar antes de sustituir un aparato."
     ]
   },
   {
@@ -74,13 +84,15 @@
     "titulo": "Una ruta a pie para terminar la semana",
     "categoria": "Deporte",
     "fecha": "2026-12-01",
-    "resumen": "La propuesta combina un paseo por el entorno del centro con una mañana al aire libre.",
-    "imagen": "img/deporte.svg",
-    "alt": "Ilustración de un balón y una canasta, símbolo de la sección de deporte",
+    "resumen": "Educación Física propone un recorrido de unos cuatro kilómetros por el parque cercano. El paseo tendrá varias paradas y terminará de nuevo en el centro.",
+    "imagen": "img/senderismo.svg",
+    "alt": "Ilustración de una bota de senderismo sobre un camino junto a unas montañas",
     "contenido": [
-      "El departamento de Educación Física ha propuesto una ruta a pie por los alrededores del centro. El recorrido será corto y tendrá varias paradas para que todo el grupo pueda mantener un ritmo cómodo.",
-      "Antes de salir se explicará el itinerario y se recordará que hay que llevar agua y calzado adecuado. El profesorado acompañará al grupo durante toda la actividad.",
-      "La fecha definitiva dependerá del tiempo y se comunicará en clase. Si no se puede realizar la salida, se buscará otra jornada."
+      "El departamento de Educación Física está organizando una salida a pie para terminar la semana con una actividad al aire libre. El recorrido tendrá unos cuatro kilómetros y seguirá los caminos del parque cercano al centro, con salida y llegada en la entrada principal.",
+      "La actividad está pensada como un paseo en grupo, sin clasificación ni tiempos que superar. Se reservará alrededor de una hora y media para completar el trayecto con calma. Habrá varias paradas para beber agua, reagruparse y observar algunos de los espacios del parque.",
+      "Antes de la salida se mostrará el itinerario en clase. Los alumnos conocerán los puntos de parada y cómo se organizará el grupo en los cruces. El profesorado acompañará el recorrido y marcará un ritmo que permita caminar juntos sin convertir la ruta en una carrera.",
+      "Para participar se pedirá llevar agua, ropa adecuada al tiempo y un calzado cómodo que ya se haya utilizado antes. El centro comunicará el horario definitivo y la información necesaria para preparar la salida. Quienes tengan dudas sobre el recorrido podrán consultarlas previamente con su profesor.",
+      "Si el tiempo impide realizar el paseo, la actividad se trasladará a otra jornada. Al regresar se dedicará un rato a comentar el recorrido y proponer otras rutas cercanas para futuras salidas. También se recogerán observaciones sobre el estado de los caminos y los lugares donde el grupo haya necesitado más tiempo."
     ]
   }
 ]
