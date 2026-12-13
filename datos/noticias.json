@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "titulo": "La biblioteca abre un club de lectura",
+    "categoria": "Cultura",
+    "fecha": "2026-12-06",
+    "resumen": "El grupo se reunirá una vez al mes para comentar un libro elegido entre todos.",
+    "imagen": "img/lectura.svg",
+    "alt": "Ilustración de un libro abierto sobre una mesa",
+    "contenido": [
+      "La biblioteca del centro ha propuesto un club de lectura abierto a todos los cursos. La idea es dedicar un rato al mes a hablar de libros sin tener que preparar un examen ni un trabajo.",
+      "En la primera reunión, cada participante podrá recomendar una lectura corta. Después se votará el libro del mes y se acordará una fecha para comentarlo. También se aceptarán cómics y recopilaciones de relatos.",
+      "Para apuntarse bastará con dejar el nombre en el mostrador de la biblioteca. No hace falta haber participado antes en un club ni leer a un ritmo concreto."
+    ]
+  },
+  {
+    "id": 2,
+    "titulo": "Un taller para crear tu primera página web",
+    "categoria": "Tecnología",
+    "fecha": "2026-12-05",
+    "resumen": "Los alumnos practicarán con HTML y CSS en una actividad pensada para principiantes.",
+    "imagen": "img/tecnologia.svg",
+    "alt": "Ilustración de un ordenador portátil con etiquetas de código en la pantalla",
+    "contenido": [
+      "El aula de informática acogerá un taller básico de creación de páginas web. Durante la sesión se explicará para qué sirven HTML y CSS y cómo se pueden combinar en un proyecto pequeño.",
+      "Cada participante preparará una página con un título, una imagen, varios párrafos y un enlace. Después podrá cambiar los colores y el tamaño de las letras para comprobar el resultado en el navegador.",
+      "Los ordenadores del aula tendrán lo necesario para hacer la actividad. Al terminar, los alumnos podrán llevarse sus archivos y continuar el ejercicio en casa."
+    ]
+  },
+  {
+    "id": 3,
+    "titulo": "El torneo de baloncesto ya tiene equipos",
+    "categoria": "Deporte",
+    "fecha": "2026-12-04",
+    "resumen": "Los partidos se jugarán durante los recreos y habrá una fase final entre los cuatro mejores.",
+    "imagen": "img/deporte.svg",
+    "alt": "Ilustración de un balón de baloncesto junto a una canasta",
+    "contenido": [
+      "El torneo de baloncesto del centro contará con ocho equipos. La organización ha cerrado las inscripciones y está preparando el calendario para que los partidos no coincidan con las clases.",
+      "Los encuentros serán cortos y se disputarán durante los recreos. Primero habrá una fase de grupos y después jugarán las semifinales los cuatro equipos con más puntos.",
+      "El calendario se colocará en el tablón del gimnasio. Si llueve y no se puede utilizar la pista, el partido se moverá a otro día."
+    ]
+  },
+  {
+    "id": 4,
+    "titulo": "El pasillo se llena de fotografías del barrio",
+    "categoria": "Cultura",
+    "fecha": "2026-12-03",
+    "resumen": "Una pequeña exposición reúne imágenes de lugares cotidianos vistos por los alumnos.",
+    "imagen": "img/lectura.svg",
+    "alt": "Ilustración de un libro abierto, símbolo de la sección de cultura",
+    "contenido": [
+      "El pasillo principal será el espacio elegido para una exposición de fotografías del barrio. La actividad propone fijarse en detalles que suelen pasar desapercibidos al ir a clase.",
+      "Cada alumno podrá presentar una imagen acompañada de un título y una explicación breve. Se podrán fotografiar calles, edificios, parques o pequeños objetos, evitando mostrar personas reconocibles sin su permiso.",
+      "La exposición permanecerá abierta durante una semana. Al finalizar, las fotografías se devolverán a sus autores."
+    ]
+  },
+  {
+    "id": 5,
+    "titulo": "El aula de informática prepara un punto de reciclaje",
+    "categoria": "Tecnología",
+    "fecha": "2026-12-02",
+    "resumen": "La recogida de pequeños accesorios ayudará a separar los residuos electrónicos del resto.",
+    "imagen": "img/tecnologia.svg",
+    "alt": "Ilustración de un ordenador portátil, símbolo de la sección de tecnología",
+    "contenido": [
+      "El centro está preparando un punto de recogida de pequeños accesorios electrónicos que ya no funcionan. Se instalará junto al aula de informática y tendrá indicaciones sobre qué materiales se pueden depositar.",
+      "Antes de llevar un objeto, los alumnos deberán consultar la lista del tablón. Los equipos grandes y las baterías dañadas no se dejarán en este punto y se consultará al personal responsable cómo gestionarlos.",
+      "La actividad incluirá una explicación sobre la diferencia entre reparar, reutilizar y reciclar. El material recogido se entregará después a un servicio de gestión de residuos."
+    ]
+  },
+  {
+    "id": 6,
+    "titulo": "Una ruta a pie para terminar la semana",
+    "categoria": "Deporte",
+    "fecha": "2026-12-01",
+    "resumen": "La propuesta combina un paseo por el entorno del centro con una mañana al aire libre.",
+    "imagen": "img/deporte.svg",
+    "alt": "Ilustración de un balón y una canasta, símbolo de la sección de deporte",
+    "contenido": [
+      "El departamento de Educación Física ha propuesto una ruta a pie por los alrededores del centro. El recorrido será corto y tendrá varias paradas para que todo el grupo pueda mantener un ritmo cómodo.",
+      "Antes de salir se explicará el itinerario y se recordará que hay que llevar agua y calzado adecuado. El profesorado acompañará al grupo durante toda la actividad.",
+      "La fecha definitiva dependerá del tiempo y se comunicará en clase. Si no se puede realizar la salida, se buscará otra jornada."
+    ]
+  }
+]
