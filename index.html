@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aula al día: un pequeño blog de noticias sobre cultura, tecnología y deporte.">
+  <title>Aula al día | Inicio</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/jquery-3.7.1.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="40" height="40">Aula al día</a>
+      <nav aria-label="Menú principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="#acerca">Acerca del blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <section class="presentacion" aria-labelledby="titulo">
+      <p class="etiqueta">EL BLOG DEL AULA</p>
+      <h1 id="titulo">Siempre hay algo que contar.</h1>
+      <p>Cultura, tecnología y deporte. Un espacio para compartir lo que pasa cerca.</p>
+    </section>
+
+    <section class="noticias" aria-labelledby="titulo-noticias">
+      <h2 id="titulo-noticias">Últimas noticias</h2>
+      <div class="herramientas">
+        <div class="filtros" role="group" aria-label="Filtrar por categoría">
+          <button type="button" class="activo" data-categoria="Todas" aria-pressed="true">Todas</button>
+          <button type="button" data-categoria="Cultura" aria-pressed="false">Cultura</button>
+          <button type="button" data-categoria="Tecnología" aria-pressed="false">Tecnología</button>
+          <button type="button" data-categoria="Deporte" aria-pressed="false">Deporte</button>
+        </div>
+        <div class="buscador">
+          <label for="buscar">Buscar noticias</label>
+          <input type="search" id="buscar" placeholder="Escribe una palabra…" maxlength="100">
+        </div>
+      </div>
+      <p id="estado" class="estado" role="status">Cargando noticias…</p>
+      <div id="lista-noticias" class="rejilla"></div>
+      <noscript><p>Activa JavaScript para cargar las noticias y utilizar los filtros.</p></noscript>
+    </section>
+
+    <section id="acerca" class="acerca" aria-labelledby="titulo-acerca">
+      <h2 id="titulo-acerca">Acerca del blog</h2>
+      <p>Aula al día es un proyecto de Ingeniería Web I de Adrian Herrera Fernandez. Reúne seis noticias ficticias sobre actividades de un centro educativo.</p>
+      <p>Los textos y las ilustraciones se han preparado para este ejercicio y no describen acontecimientos reales.</p>
+    </section>
+  </main>
+  <footer class="pie"><div class="contenedor">Aula al día · Adrian Herrera Fernandez · Ingeniería Web I</div></footer>
+</body>
+</html>
